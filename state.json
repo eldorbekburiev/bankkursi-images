@@ -81,86 +81,168 @@
     }
   ],
   "last_rates": {
-    "updated": "30.11.2026 15:10",
+    "updated": "01.12.2026 09:10",
     "banks": [
       {
         "name": "Agrobank",
-        "buy": 11970,
-        "sell": 12060
-      },
-      {
-        "name": "Aloqabank",
-        "buy": 11950,
-        "sell": 12040
-      },
-      {
-        "name": "Anorbank",
-        "buy": 12000,
-        "sell": 12060
-      },
-      {
-        "name": "Asakabank",
-        "buy": 12000,
-        "sell": 12050
-      },
-      {
-        "name": "Asia Alliance Bank",
         "buy": 11980,
-        "sell": 12050
-      },
-      {
-        "name": "Hamkorbank",
-        "buy": 11960,
         "sell": 12070
       },
       {
-        "name": "InFinBank",
-        "buy": 11980,
+        "name": "Aloqabank",
+        "buy": 11970,
         "sell": 12050
       },
       {
+        "name": "Anorbank",
+        "buy": 11970,
+        "sell": 12040
+      },
+      {
+        "name": "Asakabank",
+        "buy": 12010,
+        "sell": 12070
+      },
+      {
+        "name": "Asia Alliance Bank",
+        "buy": 12005,
+        "sell": 12055
+      },
+      {
+        "name": "Hamkorbank",
+        "buy": 11970,
+        "sell": 12080
+      },
+      {
+        "name": "InFinBank",
+        "buy": 12000,
+        "sell": 12080
+      },
+      {
         "name": "Ipak Yo‘li bank",
-        "buy": 11960,
+        "buy": 11980,
         "sell": 12070
       },
       {
         "name": "Ipoteka-bank",
-        "buy": 11945,
-        "sell": 12065
+        "buy": 11970,
+        "sell": 12085
       },
       {
         "name": "Kapitalbank",
-        "buy": 11960,
-        "sell": 12050
+        "buy": 11940,
+        "sell": 12030
       },
       {
         "name": "Orient Finans Bank",
-        "buy": 11970,
-        "sell": 12060
+        "buy": 12000,
+        "sell": 12085
       },
       {
         "name": "O‘zmilliybank",
+        "buy": 12010,
+        "sell": 12080
+      },
+      {
+        "name": "Poytaxt bank",
+        "buy": 11970,
+        "sell": 12080
+      },
+      {
+        "name": "Turonbank",
+        "buy": 11970,
+        "sell": 12070
+      },
+      {
+        "name": "Xalq bank",
+        "buy": 11970,
+        "sell": 12070
+      }
+    ]
+  },
+  "pending": {
+    "id": "20261201_0910",
+    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_01-12-2026_0910.png",
+    "date": "01.12.2026",
+    "time": "09:10",
+    "rates": [
+      {
+        "name": "Agrobank",
         "buy": 11980,
         "sell": 12070
       },
       {
-        "name": "Poytaxt bank",
-        "buy": 11960,
+        "name": "Aloqabank",
+        "buy": 11970,
+        "sell": 12050
+      },
+      {
+        "name": "Anorbank",
+        "buy": 11970,
+        "sell": 12040
+      },
+      {
+        "name": "Asakabank",
+        "buy": 12010,
         "sell": 12070
       },
       {
+        "name": "Asia Alliance Bank",
+        "buy": 12005,
+        "sell": 12055
+      },
+      {
+        "name": "Hamkorbank",
+        "buy": 11970,
+        "sell": 12080
+      },
+      {
+        "name": "InFinBank",
+        "buy": 12000,
+        "sell": 12080
+      },
+      {
+        "name": "Ipak Yo‘li bank",
+        "buy": 11980,
+        "sell": 12070
+      },
+      {
+        "name": "Ipoteka-bank",
+        "buy": 11970,
+        "sell": 12085
+      },
+      {
+        "name": "Kapitalbank",
+        "buy": 11940,
+        "sell": 12030
+      },
+      {
+        "name": "Orient Finans Bank",
+        "buy": 12000,
+        "sell": 12085
+      },
+      {
+        "name": "O‘zmilliybank",
+        "buy": 12010,
+        "sell": 12080
+      },
+      {
+        "name": "Poytaxt bank",
+        "buy": 11970,
+        "sell": 12080
+      },
+      {
         "name": "Turonbank",
-        "buy": 11960,
-        "sell": 12060
+        "buy": 11970,
+        "sell": 12070
       },
       {
         "name": "Xalq bank",
-        "buy": 11960,
-        "sell": 12050
+        "buy": 11970,
+        "sell": 12070
       }
     ]
   },
-  "pending": null,
   "processed_message_ids": [
     3,
     5,
@@ -254,7 +336,9 @@
     103,
     104,
     105,
-    107
+    107,
+    108,
+    109
   ],
   "history": [
     {
