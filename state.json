@@ -160,89 +160,7 @@
       }
     ]
   },
-  "pending": {
-    "id": "20261201_1400",
-    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_01-12-2026_1400.png",
-    "date": "01.12.2026",
-    "time": "14:00",
-    "rates": [
-      {
-        "name": "Agrobank",
-        "buy": 11980,
-        "sell": 12070
-      },
-      {
-        "name": "Aloqabank",
-        "buy": 11970,
-        "sell": 12050
-      },
-      {
-        "name": "Anorbank",
-        "buy": 11970,
-        "sell": 12040
-      },
-      {
-        "name": "Asakabank",
-        "buy": 12010,
-        "sell": 12070
-      },
-      {
-        "name": "Asia Alliance Bank",
-        "buy": 12005,
-        "sell": 12055
-      },
-      {
-        "name": "Hamkorbank",
-        "buy": 11970,
-        "sell": 12080
-      },
-      {
-        "name": "InFinBank",
-        "buy": 12000,
-        "sell": 12080
-      },
-      {
-        "name": "Ipak Yo‘li bank",
-        "buy": 11980,
-        "sell": 12070
-      },
-      {
-        "name": "Ipoteka-bank",
-        "buy": 11970,
-        "sell": 12065
-      },
-      {
-        "name": "Kapitalbank",
-        "buy": 11970,
-        "sell": 12060
-      },
-      {
-        "name": "Orient Finans Bank",
-        "buy": 12000,
-        "sell": 12085
-      },
-      {
-        "name": "O‘zmilliybank",
-        "buy": 12010,
-        "sell": 12080
-      },
-      {
-        "name": "Poytaxt bank",
-        "buy": 11970,
-        "sell": 12080
-      },
-      {
-        "name": "Turonbank",
-        "buy": 11970,
-        "sell": 12070
-      },
-      {
-        "name": "Xalq bank",
-        "buy": 11970,
-        "sell": 12050
-      }
-    ]
-  },
+  "pending": null,
   "processed_message_ids": [
     3,
     5,
@@ -341,7 +259,9 @@
     109,
     110,
     112,
-    113
+    113,
+    114,
+    115
   ],
   "history": [
     {
@@ -1489,6 +1409,87 @@
           "name": "Xalq bank",
           "buy": 11970,
           "sell": 12070
+        }
+      ]
+    },
+    {
+      "id": "20261201_1400",
+      "posted_at": "2026-12-01T15:14:15+05:00",
+      "rates": [
+        {
+          "name": "Agrobank",
+          "buy": 11980,
+          "sell": 12070
+        },
+        {
+          "name": "Aloqabank",
+          "buy": 11970,
+          "sell": 12050
+        },
+        {
+          "name": "Anorbank",
+          "buy": 11970,
+          "sell": 12040
+        },
+        {
+          "name": "Asakabank",
+          "buy": 12010,
+          "sell": 12070
+        },
+        {
+          "name": "Asia Alliance Bank",
+          "buy": 12005,
+          "sell": 12055
+        },
+        {
+          "name": "Hamkorbank",
+          "buy": 11970,
+          "sell": 12080
+        },
+        {
+          "name": "InFinBank",
+          "buy": 12000,
+          "sell": 12080
+        },
+        {
+          "name": "Ipak Yo‘li bank",
+          "buy": 11980,
+          "sell": 12070
+        },
+        {
+          "name": "Ipoteka-bank",
+          "buy": 11970,
+          "sell": 12065
+        },
+        {
+          "name": "Kapitalbank",
+          "buy": 11970,
+          "sell": 12060
+        },
+        {
+          "name": "Orient Finans Bank",
+          "buy": 12000,
+          "sell": 12085
+        },
+        {
+          "name": "O‘zmilliybank",
+          "buy": 12010,
+          "sell": 12080
+        },
+        {
+          "name": "Poytaxt bank",
+          "buy": 11970,
+          "sell": 12080
+        },
+        {
+          "name": "Turonbank",
+          "buy": 11970,
+          "sell": 12070
+        },
+        {
+          "name": "Xalq bank",
+          "buy": 11970,
+          "sell": 12050
         }
       ]
     }
