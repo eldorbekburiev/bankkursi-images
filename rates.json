@@ -1,5 +1,5 @@
 {
- "updated": "02.12.2026 13:00",
+ "updated": "02.12.2026 15:50",
  "banks": [
   {
    "name": "Agrobank",
@@ -23,8 +23,8 @@
   },
   {
    "name": "Asia Alliance Bank",
-   "buy": 12005,
-   "sell": 12055
+   "buy": 12010,
+   "sell": 12065
   },
   {
    "name": "Hamkorbank",
