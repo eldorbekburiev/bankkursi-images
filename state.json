@@ -81,7 +81,7 @@
     }
   ],
   "last_rates": {
-    "updated": "02.12.2026 09:15",
+    "updated": "02.12.2026 13:00",
     "banks": [
       {
         "name": "Agrobank",
@@ -105,8 +105,8 @@
       },
       {
         "name": "Asia Alliance Bank",
-        "buy": 11980,
-        "sell": 12030
+        "buy": 12005,
+        "sell": 12055
       },
       {
         "name": "Hamkorbank",
@@ -126,12 +126,12 @@
       {
         "name": "Ipoteka-bank",
         "buy": 11965,
-        "sell": 12055
+        "sell": 12050
       },
       {
         "name": "Kapitalbank",
-        "buy": 11970,
-        "sell": 12060
+        "buy": 11965,
+        "sell": 12045
       },
       {
         "name": "Orient Finans Bank",
@@ -160,7 +160,89 @@
       }
     ]
   },
-  "pending": null,
+  "pending": {
+    "id": "20261202_1300",
+    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_02-12-2026_1300.png",
+    "date": "02.12.2026",
+    "time": "13:00",
+    "rates": [
+      {
+        "name": "Agrobank",
+        "buy": 11970,
+        "sell": 12060
+      },
+      {
+        "name": "Aloqabank",
+        "buy": 11970,
+        "sell": 12060
+      },
+      {
+        "name": "Anorbank",
+        "buy": 11970,
+        "sell": 12040
+      },
+      {
+        "name": "Asakabank",
+        "buy": 12000,
+        "sell": 12060
+      },
+      {
+        "name": "Asia Alliance Bank",
+        "buy": 12005,
+        "sell": 12055
+      },
+      {
+        "name": "Hamkorbank",
+        "buy": 11970,
+        "sell": 12080
+      },
+      {
+        "name": "InFinBank",
+        "buy": 11990,
+        "sell": 12050
+      },
+      {
+        "name": "Ipak Yo‘li bank",
+        "buy": 11970,
+        "sell": 12060
+      },
+      {
+        "name": "Ipoteka-bank",
+        "buy": 11965,
+        "sell": 12050
+      },
+      {
+        "name": "Kapitalbank",
+        "buy": 11965,
+        "sell": 12045
+      },
+      {
+        "name": "Orient Finans Bank",
+        "buy": 11980,
+        "sell": 12070
+      },
+      {
+        "name": "O‘zmilliybank",
+        "buy": 12000,
+        "sell": 12070
+      },
+      {
+        "name": "Poytaxt bank",
+        "buy": 11970,
+        "sell": 12070
+      },
+      {
+        "name": "Turonbank",
+        "buy": 11970,
+        "sell": 12050
+      },
+      {
+        "name": "Xalq bank",
+        "buy": 11970,
+        "sell": 12040
+      }
+    ]
+  },
   "processed_message_ids": [
     3,
     5,
@@ -264,7 +346,9 @@
     115,
     116,
     117,
-    118
+    118,
+    120,
+    121
   ],
   "history": [
     {
@@ -1580,5 +1664,6 @@
     }
   ],
   "last_error_date": "2026-12-02",
-  "last_error": "valyutalarkursi_fetch_permission"
+  "last_error": "valyutalarkursi_fetch_permission",
+  "valyutalarkursi_note": "WebFetch ruxsati o'tmasa: curl https://valyutalarkursi.uz/uz/exchange-rates/?currency_id=1&rate_type=branch (JSON, /uz/ sahifa ishlatadigan API)"
 }
