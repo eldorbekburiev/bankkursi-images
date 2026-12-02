@@ -261,7 +261,8 @@
     112,
     113,
     114,
-    115
+    115,
+    116
   ],
   "history": [
     {
@@ -1494,6 +1495,6 @@
       ]
     }
   ],
-  "last_error_date": "2026-12-01",
+  "last_error_date": "2026-12-02",
   "last_error": "valyutalarkursi_fetch_permission"
 }
