@@ -1,5 +1,5 @@
 {
- "updated": "03.12.2026 09:07",
+ "updated": "03.12.2026 09:12",
  "banks": [
   {
    "name": "Agrobank",
@@ -63,8 +63,8 @@
   },
   {
    "name": "Poytaxt bank",
-   "buy": 11970,
-   "sell": 12070
+   "buy": 11990,
+   "sell": 12100
   },
   {
    "name": "Turonbank",
