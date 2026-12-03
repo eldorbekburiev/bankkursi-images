@@ -276,7 +276,8 @@
     129,
     130,
     131,
-    132
+    132,
+    134
   ],
   "history": [
     {
@@ -1755,7 +1756,7 @@
       ]
     }
   ],
-  "last_error_date": "2026-12-02",
+  "last_error_date": "2026-12-03",
   "last_error": "valyutalarkursi_fetch_permission",
   "valyutalarkursi_note": "WebFetch ruxsati o'tmasa: curl https://valyutalarkursi.uz/uz/exchange-rates/?currency_id=1&rate_type=branch (JSON, /uz/ sahifa ishlatadigan API)"
 }
