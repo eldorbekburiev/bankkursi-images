@@ -81,7 +81,7 @@
     }
   ],
   "last_rates": {
-    "updated": "03.12.2026 09:12",
+    "updated": "03.12.2026 09:20",
     "banks": [
       {
         "name": "Agrobank",
@@ -105,8 +105,8 @@
       },
       {
         "name": "Asia Alliance Bank",
-        "buy": 12020,
-        "sell": 12080
+        "buy": 12035,
+        "sell": 12095
       },
       {
         "name": "Hamkorbank",
@@ -160,7 +160,89 @@
       }
     ]
   },
-  "pending": null,
+  "pending": {
+    "id": "20261203_0920",
+    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_03-12-2026_0920.png",
+    "date": "03.12.2026",
+    "time": "09:20",
+    "rates": [
+      {
+        "name": "Agrobank",
+        "buy": 12000,
+        "sell": 12090
+      },
+      {
+        "name": "Aloqabank",
+        "buy": 11990,
+        "sell": 12070
+      },
+      {
+        "name": "Anorbank",
+        "buy": 12015,
+        "sell": 12075
+      },
+      {
+        "name": "Asakabank",
+        "buy": 12020,
+        "sell": 12080
+      },
+      {
+        "name": "Asia Alliance Bank",
+        "buy": 12035,
+        "sell": 12095
+      },
+      {
+        "name": "Hamkorbank",
+        "buy": 11990,
+        "sell": 12100
+      },
+      {
+        "name": "InFinBank",
+        "buy": 12020,
+        "sell": 12070
+      },
+      {
+        "name": "Ipak Yo‘li bank",
+        "buy": 12000,
+        "sell": 12100
+      },
+      {
+        "name": "Ipoteka-bank",
+        "buy": 11990,
+        "sell": 12075
+      },
+      {
+        "name": "Kapitalbank",
+        "buy": 11965,
+        "sell": 12045
+      },
+      {
+        "name": "Orient Finans Bank",
+        "buy": 12000,
+        "sell": 12100
+      },
+      {
+        "name": "O‘zmilliybank",
+        "buy": 12030,
+        "sell": 12100
+      },
+      {
+        "name": "Poytaxt bank",
+        "buy": 11990,
+        "sell": 12100
+      },
+      {
+        "name": "Turonbank",
+        "buy": 11990,
+        "sell": 12100
+      },
+      {
+        "name": "Xalq bank",
+        "buy": 11990,
+        "sell": 12070
+      }
+    ]
+  },
   "processed_message_ids": [
     3,
     5,
@@ -273,7 +355,10 @@
     126,
     127,
     128,
-    129
+    129,
+    130,
+    131,
+    132
   ],
   "history": [
     {
