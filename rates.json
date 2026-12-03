@@ -1,50 +1,50 @@
 {
- "updated": "02.12.2026 15:50",
+ "updated": "03.12.2026 09:07",
  "banks": [
   {
    "name": "Agrobank",
-   "buy": 11970,
-   "sell": 12060
+   "buy": 12000,
+   "sell": 12090
   },
   {
    "name": "Aloqabank",
-   "buy": 11970,
-   "sell": 12060
+   "buy": 11990,
+   "sell": 12070
   },
   {
    "name": "Anorbank",
-   "buy": 11970,
-   "sell": 12040
+   "buy": 12015,
+   "sell": 12075
   },
   {
    "name": "Asakabank",
-   "buy": 12000,
-   "sell": 12060
-  },
-  {
-   "name": "Asia Alliance Bank",
-   "buy": 12010,
-   "sell": 12065
-  },
-  {
-   "name": "Hamkorbank",
-   "buy": 11970,
+   "buy": 12020,
    "sell": 12080
   },
   {
-   "name": "InFinBank",
+   "name": "Asia Alliance Bank",
+   "buy": 12020,
+   "sell": 12080
+  },
+  {
+   "name": "Hamkorbank",
    "buy": 11990,
-   "sell": 12050
+   "sell": 12100
+  },
+  {
+   "name": "InFinBank",
+   "buy": 12020,
+   "sell": 12070
   },
   {
    "name": "Ipak Yo‘li bank",
-   "buy": 11970,
-   "sell": 12060
+   "buy": 12000,
+   "sell": 12100
   },
   {
    "name": "Ipoteka-bank",
-   "buy": 11965,
-   "sell": 12050
+   "buy": 11990,
+   "sell": 12075
   },
   {
    "name": "Kapitalbank",
@@ -53,13 +53,13 @@
   },
   {
    "name": "Orient Finans Bank",
-   "buy": 11980,
-   "sell": 12070
+   "buy": 12000,
+   "sell": 12100
   },
   {
    "name": "O‘zmilliybank",
-   "buy": 12000,
-   "sell": 12070
+   "buy": 12030,
+   "sell": 12100
   },
   {
    "name": "Poytaxt bank",
@@ -68,90 +68,14 @@
   },
   {
    "name": "Turonbank",
-   "buy": 11970,
-   "sell": 12050
+   "buy": 11990,
+   "sell": 12100
   },
   {
    "name": "Xalq bank",
-   "buy": 11970,
-   "sell": 12040
+   "buy": 11990,
+   "sell": 12070
   }
  ],
- "prev": [
-  {
-   "name": "Agrobank",
-   "buy": 11970,
-   "sell": 12060
-  },
-  {
-   "name": "Aloqabank",
-   "buy": 11970,
-   "sell": 12060
-  },
-  {
-   "name": "Anorbank",
-   "buy": 11970,
-   "sell": 12040
-  },
-  {
-   "name": "Asakabank",
-   "buy": 12000,
-   "sell": 12060
-  },
-  {
-   "name": "Asia Alliance Bank",
-   "buy": 11980,
-   "sell": 12030
-  },
-  {
-   "name": "Hamkorbank",
-   "buy": 11970,
-   "sell": 12080
-  },
-  {
-   "name": "InFinBank",
-   "buy": 11990,
-   "sell": 12050
-  },
-  {
-   "name": "Ipak Yo‘li bank",
-   "buy": 11970,
-   "sell": 12060
-  },
-  {
-   "name": "Ipoteka-bank",
-   "buy": 11965,
-   "sell": 12055
-  },
-  {
-   "name": "Kapitalbank",
-   "buy": 11970,
-   "sell": 12060
-  },
-  {
-   "name": "Orient Finans Bank",
-   "buy": 11980,
-   "sell": 12070
-  },
-  {
-   "name": "O‘zmilliybank",
-   "buy": 12000,
-   "sell": 12070
-  },
-  {
-   "name": "Poytaxt bank",
-   "buy": 11970,
-   "sell": 12070
-  },
-  {
-   "name": "Turonbank",
-   "buy": 11970,
-   "sell": 12050
-  },
-  {
-   "name": "Xalq bank",
-   "buy": 11970,
-   "sell": 12040
-  }
- ]
+ "prev": null
 }
