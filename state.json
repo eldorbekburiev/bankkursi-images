@@ -81,7 +81,7 @@
     }
   ],
   "last_rates": {
-    "updated": "03.12.2026 11:00",
+    "updated": "03.12.2026 13:00",
     "banks": [
       {
         "name": "Agrobank",
@@ -105,8 +105,8 @@
       },
       {
         "name": "Asia Alliance Bank",
-        "buy": 12035,
-        "sell": 12095
+        "buy": 12020,
+        "sell": 12080
       },
       {
         "name": "Hamkorbank",
@@ -126,7 +126,7 @@
       {
         "name": "Ipoteka-bank",
         "buy": 11990,
-        "sell": 12075
+        "sell": 12070
       },
       {
         "name": "Kapitalbank",
@@ -161,10 +161,10 @@
     ]
   },
   "pending": {
-    "id": "20261203_1100",
-    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_03-12-2026_1100.png",
+    "id": "20261203_1300",
+    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_03-12-2026_1300.png",
     "date": "03.12.2026",
-    "time": "11:00",
+    "time": "13:00",
     "rates": [
       {
         "name": "Agrobank",
@@ -188,8 +188,8 @@
       },
       {
         "name": "Asia Alliance Bank",
-        "buy": 12035,
-        "sell": 12095
+        "buy": 12020,
+        "sell": 12080
       },
       {
         "name": "Hamkorbank",
@@ -209,7 +209,7 @@
       {
         "name": "Ipoteka-bank",
         "buy": 11990,
-        "sell": 12075
+        "sell": 12070
       },
       {
         "name": "Kapitalbank",
@@ -361,7 +361,9 @@
     132,
     134,
     135,
-    136
+    136,
+    137,
+    138
   ],
   "history": [
     {
