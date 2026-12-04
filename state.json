@@ -81,7 +81,7 @@
     }
   ],
   "last_rates": {
-    "updated": "04.12.2026 10:00",
+    "updated": "04.12.2026 13:00",
     "banks": [
       {
         "name": "Agrobank",
@@ -105,13 +105,13 @@
       },
       {
         "name": "Asia Alliance Bank",
-        "buy": 12025,
-        "sell": 12095
+        "buy": 12050,
+        "sell": 12100
       },
       {
         "name": "Hamkorbank",
         "buy": 12000,
-        "sell": 12110
+        "sell": 12120
       },
       {
         "name": "InFinBank",
@@ -126,12 +126,12 @@
       {
         "name": "Ipoteka-bank",
         "buy": 12000,
-        "sell": 12115
+        "sell": 12120
       },
       {
         "name": "Kapitalbank",
-        "buy": 12020,
-        "sell": 12100
+        "buy": 12035,
+        "sell": 12115
       },
       {
         "name": "Orient Finans Bank",
@@ -161,10 +161,10 @@
     ]
   },
   "pending": {
-    "id": "20261204_1000",
-    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_04-12-2026_1000.png",
+    "id": "20261204_1300",
+    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_04-12-2026_1300.png",
     "date": "04.12.2026",
-    "time": "10:00",
+    "time": "13:00",
     "rates": [
       {
         "name": "Agrobank",
@@ -188,13 +188,13 @@
       },
       {
         "name": "Asia Alliance Bank",
-        "buy": 12025,
-        "sell": 12095
+        "buy": 12050,
+        "sell": 12100
       },
       {
         "name": "Hamkorbank",
         "buy": 12000,
-        "sell": 12110
+        "sell": 12120
       },
       {
         "name": "InFinBank",
@@ -209,12 +209,12 @@
       {
         "name": "Ipoteka-bank",
         "buy": 12000,
-        "sell": 12115
+        "sell": 12120
       },
       {
         "name": "Kapitalbank",
-        "buy": 12020,
-        "sell": 12100
+        "buy": 12035,
+        "sell": 12115
       },
       {
         "name": "Orient Finans Bank",
@@ -372,7 +372,9 @@
     144,
     145,
     147,
-    148
+    148,
+    149,
+    150
   ],
   "history": [
     {
