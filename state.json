@@ -81,7 +81,7 @@
     }
   ],
   "last_rates": {
-    "updated": "03.12.2026 17:00",
+    "updated": "04.12.2026 09:00",
     "banks": [
       {
         "name": "Agrobank",
@@ -120,8 +120,8 @@
       },
       {
         "name": "Ipak Yo‘li bank",
-        "buy": 12000,
-        "sell": 12100
+        "buy": 12010,
+        "sell": 12110
       },
       {
         "name": "Ipoteka-bank",
@@ -161,10 +161,10 @@
     ]
   },
   "pending": {
-    "id": "20261203_1700",
-    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_03-12-2026_1700.png",
-    "date": "03.12.2026",
-    "time": "17:00",
+    "id": "20261204_0900",
+    "image_url": "https://raw.githubusercontent.com/eldorbekburiev/bankkursi-images/main/img/dollar_kursi_04-12-2026_0900.png",
+    "date": "04.12.2026",
+    "time": "09:00",
     "rates": [
       {
         "name": "Agrobank",
@@ -203,8 +203,8 @@
       },
       {
         "name": "Ipak Yo‘li bank",
-        "buy": 12000,
-        "sell": 12100
+        "buy": 12010,
+        "sell": 12110
       },
       {
         "name": "Ipoteka-bank",
@@ -365,7 +365,9 @@
     137,
     138,
     139,
-    140
+    140,
+    141,
+    142
   ],
   "history": [
     {
@@ -1926,7 +1928,7 @@
       ]
     }
   ],
-  "last_error_date": "2026-12-03",
+  "last_error_date": "2026-12-04",
   "last_error": "valyutalarkursi_fetch_permission",
   "valyutalarkursi_note": "WebFetch ruxsati o'tmasa: curl https://valyutalarkursi.uz/uz/exchange-rates/?currency_id=1&rate_type=branch (JSON, /uz/ sahifa ishlatadigan API)"
 }
